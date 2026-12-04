@@ -1,0 +1,35 @@
+:root {
+  /* Color Grading Tokens — Editorial Dark */
+  --bg-canvas: #0a0a0b;
+  --bg-surface: #121215;
+  --bg-surface-hover: #17171b;
+  --border-hairline: #222226;
+
+  --bg-input: #18181c;
+  --border-input: #2e2e34;
+  --focus-ring: #e4e4e7;
+
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #71717a;
+
+  --accent-amber: #d97706;
+  --accent-amber-hover: #b45309;
+  --accent-amber-soft: rgba(217, 119, 6, 0.1);
+  --accent-amber-border: rgba(217, 119, 6, 0.4);
+
+  --accent-emerald: #10b981;
+  --accent-emerald-soft: rgba(16, 185, 129, 0.08);
+  --accent-emerald-border: rgba(16, 185, 129, 0.35);
+
+  --status-danger: #ef4444;
+  --status-danger-soft: rgba(239, 68, 68, 0.08);
+  --status-danger-border: rgba(239, 68, 68, 0.35);
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --container-max: 780px;
+}
